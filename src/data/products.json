@@ -29,6 +29,16 @@
     "sourcingRange": "₹360–₹420",
     "sellingPrice": "₹1,299",
     "estimatedNetProfit": "₹440+/order",
+    "calcPreset": {
+      "sourcingCost": 390,
+      "sellingPrice": 1299,
+      "adCpa": 250,
+      "forwardShipping": 80,
+      "reverseShipping": 75,
+      "packagingCost": 15,
+      "rtoPercent": 28,
+      "totalOrders": 100
+    },
     "lockedNote": "Supplier & Meta Ad Proof — Telegram VIP Only"
   },
   {
@@ -40,6 +50,16 @@
     "sourcingRange": "₹520–₹690",
     "sellingPrice": "₹1,699",
     "estimatedNetProfit": "₹400+/order",
+    "calcPreset": {
+      "sourcingCost": 610,
+      "sellingPrice": 1699,
+      "adCpa": 250,
+      "forwardShipping": 80,
+      "reverseShipping": 75,
+      "packagingCost": 15,
+      "rtoPercent": 25,
+      "totalOrders": 100
+    },
     "lockedNote": "Supplier & Meta Ad Proof — Telegram VIP Only"
   },
   {
@@ -51,6 +71,16 @@
     "sourcingRange": "₹280–₹390",
     "sellingPrice": "₹1,099",
     "estimatedNetProfit": "₹300+/order",
+    "calcPreset": {
+      "sourcingCost": 335,
+      "sellingPrice": 1099,
+      "adCpa": 250,
+      "forwardShipping": 80,
+      "reverseShipping": 75,
+      "packagingCost": 15,
+      "rtoPercent": 33,
+      "totalOrders": 100
+    },
     "lockedNote": "Supplier & Meta Ad Proof — Telegram VIP Only"
   },
   {
@@ -62,6 +92,16 @@
     "sourcingRange": "₹350–₹480",
     "sellingPrice": "₹1,299",
     "estimatedNetProfit": "₹350+/order",
+    "calcPreset": {
+      "sourcingCost": 415,
+      "sellingPrice": 1299,
+      "adCpa": 250,
+      "forwardShipping": 80,
+      "reverseShipping": 75,
+      "packagingCost": 15,
+      "rtoPercent": 33,
+      "totalOrders": 100
+    },
     "lockedNote": "Supplier & Meta Ad Proof — Telegram VIP Only"
   }
 ]

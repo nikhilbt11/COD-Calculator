@@ -15,7 +15,28 @@ const jetBrainsMono = JetBrains_Mono({
 export const metadata: Metadata = {
   title: "Indian COD & RTO Profit Calculator | Margin Drops",
   description:
-    "Research Indian COD products with clear profit, delivery, and RTO risk estimates.",
+    "Calculate Indian cash-on-delivery profit after ad spend, forward shipping, and RTO costs. Explore manually verified product dossiers from Margin Drops.",
+  keywords: [
+    "Indian COD profit calculator",
+    "RTO calculator India",
+    "cash on delivery dropshipping India",
+    "COD product research",
+    "Margin Drops",
+  ],
+  openGraph: {
+    title: "Indian COD & RTO Profit Calculator | Margin Drops",
+    description:
+      "See product profit after Indian COD delivery costs, ad spend, and return-to-origin risk.",
+    siteName: "Margin Drops",
+    locale: "en_IN",
+    type: "website",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Indian COD & RTO Profit Calculator | Margin Drops",
+    description:
+      "Calculate Indian COD profit after ad spend, shipping, and RTO costs.",
+  },
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {

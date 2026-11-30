@@ -1,0 +1,67 @@
+[
+  {
+    "id": "portable-mini-air-blower",
+    "name": "Portable Mini Air Blower",
+    "category": "Gadgets",
+    "isUnlocked": true,
+    "activeMetaAds": "15+ days",
+    "sourcing": "₹460 (IndiaMART TrustSEAL)",
+    "sellingPrice": "₹1,499",
+    "estimatedNetProfit": "₹554/delivered order",
+    "rtoRisk": "Low–Medium",
+    "calcPreset": {
+      "sourcingCost": 460,
+      "sellingPrice": 1499,
+      "adCpa": 250,
+      "forwardShipping": 80,
+      "reverseShipping": 75,
+      "packagingCost": 15,
+      "rtoPercent": 25,
+      "totalOrders": 100
+    }
+  },
+  {
+    "id": "electric-scalp-massager",
+    "name": "Electric Scalp Massager",
+    "category": "Beauty & Health",
+    "isUnlocked": false,
+    "activeMetaAds": "12+ days",
+    "sourcingRange": "₹360–₹420",
+    "sellingPrice": "₹1,299",
+    "estimatedNetProfit": "₹440+/order",
+    "lockedNote": "Supplier & Meta Ad Proof — Telegram VIP Only"
+  },
+  {
+    "id": "compact-car-vacuum",
+    "name": "Compact Car Vacuum",
+    "category": "Gadgets",
+    "isUnlocked": false,
+    "activeMetaAds": "10+ days",
+    "sourcingRange": "₹520–₹690",
+    "sellingPrice": "₹1,699",
+    "estimatedNetProfit": "₹400+/order",
+    "lockedNote": "Supplier & Meta Ad Proof — Telegram VIP Only"
+  },
+  {
+    "id": "cordless-kitchen-chopper",
+    "name": "Cordless Kitchen Chopper",
+    "category": "Home & Kitchen",
+    "isUnlocked": false,
+    "activeMetaAds": "14+ days",
+    "sourcingRange": "₹280–₹390",
+    "sellingPrice": "₹1,099",
+    "estimatedNetProfit": "₹300+/order",
+    "lockedNote": "Supplier & Meta Ad Proof — Telegram VIP Only"
+  },
+  {
+    "id": "ergonomic-laptop-stand",
+    "name": "Ergonomic Laptop Stand",
+    "category": "Home & Kitchen",
+    "isUnlocked": false,
+    "activeMetaAds": "11+ days",
+    "sourcingRange": "₹350–₹480",
+    "sellingPrice": "₹1,299",
+    "estimatedNetProfit": "₹350+/order",
+    "lockedNote": "Supplier & Meta Ad Proof — Telegram VIP Only"
+  }
+]

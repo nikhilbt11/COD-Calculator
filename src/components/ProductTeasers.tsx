@@ -1,6 +1,7 @@
 "use client";
 
 import { ArrowRight, Calculator, Download, LockKeyhole, ShieldCheck } from "lucide-react";
+import { PricingLink } from "@/components/PricingLink";
 import productData from "@/data/products.json";
 import { FREE_SAMPLE_PDF_PATH } from "@/lib/config";
 import type { Product } from "@/types/product";
@@ -49,12 +50,11 @@ function LockedProductCard({ product }: { product: Product }) {
         </p>
       </div>
 
-      <a
-        href="#pricing"
+      <PricingLink
         className="mt-auto inline-flex items-center justify-center gap-2 rounded-lg bg-emerald-500 px-3 py-2.5 text-xs font-semibold text-slate-950 transition hover:bg-emerald-400 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-emerald-300"
       >
         Unlock in VIP — ₹499/mo <ArrowRight aria-hidden="true" className="h-3.5 w-3.5" />
-      </a>
+      </PricingLink>
     </article>
   );
 }
@@ -101,15 +101,15 @@ export function ProductTeasers() {
               <h3 className="mt-3 text-xl font-semibold tracking-tight text-white sm:text-2xl">{sampleProduct.name}</h3>
               <div className="mt-5 grid grid-cols-2 gap-x-4 gap-y-4 sm:grid-cols-4">
                 <SampleMetric label="Active Ads" value={sampleProduct.activeMetaAds} />
-                <SampleMetric label="Sourcing" value={sampleProduct.sourcing?.split(" ")[0] ?? "—"} />
+                <SampleMetric label="Sourcing" value={sampleProduct.sourcing ?? "—"} />
                 <SampleMetric label="Selling Price" value={sampleProduct.sellingPrice} />
-                <SampleMetric label="Est. Net Profit @ 25% RTO" value={sampleProduct.estimatedNetProfit?.replace("/delivered order", "/order") ?? "—"} accent />
+                <SampleMetric label="Est. Net Profit @ 25% RTO" value={sampleProduct.estimatedNetProfit ?? "—"} accent />
               </div>
             </div>
             <div className="flex w-full flex-col gap-2 sm:flex-row lg:w-auto lg:min-w-[225px] lg:flex-col">
               <a
                 href={FREE_SAMPLE_PDF_PATH}
-                download
+                download="Margin-Drops-Red-Light-Scalp-Massager-Dossier.pdf"
                 className="inline-flex min-h-10 items-center justify-center gap-2 rounded-lg bg-emerald-500 px-4 py-2.5 text-xs font-semibold text-slate-950 transition hover:bg-emerald-400 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-emerald-300"
               >
                 <Download aria-hidden="true" className="h-4 w-4" /> Download Free 1-Page PDF

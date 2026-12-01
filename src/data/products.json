@@ -1,14 +1,34 @@
 [
   {
+    "id": "red-light-scalp-massager",
+    "name": "3-in-1 Red Light Scalp Massager",
+    "category": "Beauty & Health",
+    "isUnlocked": true,
+    "activeMetaAds": "10+ days (10+ active ads)",
+    "sourcing": "₹950 (IndiaMART TrustSEAL)",
+    "sellingPrice": "₹2,849",
+    "estimatedNetProfit": "₹1,407/delivered order",
+    "rtoRisk": "Medium (Partial COD recommended)",
+    "calcPreset": {
+      "sourcingCost": 950,
+      "sellingPrice": 2849,
+      "adCpa": 250,
+      "forwardShipping": 80,
+      "reverseShipping": 75,
+      "packagingCost": 20,
+      "rtoPercent": 25,
+      "totalOrders": 100
+    }
+  },
+  {
     "id": "portable-mini-air-blower",
     "name": "Portable Mini Air Blower",
     "category": "Gadgets",
-    "isUnlocked": true,
+    "isUnlocked": false,
     "activeMetaAds": "15+ days",
-    "sourcing": "₹460 (IndiaMART TrustSEAL)",
+    "sourcingRange": "₹420–₹480",
     "sellingPrice": "₹1,499",
-    "estimatedNetProfit": "₹554/delivered order",
-    "rtoRisk": "Low–Medium",
+    "estimatedNetProfit": "₹550+/order",
     "calcPreset": {
       "sourcingCost": 460,
       "sellingPrice": 1499,
@@ -17,26 +37,6 @@
       "reverseShipping": 75,
       "packagingCost": 15,
       "rtoPercent": 25,
-      "totalOrders": 100
-    }
-  },
-  {
-    "id": "electric-scalp-massager",
-    "name": "Electric Scalp Massager",
-    "category": "Beauty & Health",
-    "isUnlocked": false,
-    "activeMetaAds": "12+ days",
-    "sourcingRange": "₹360–₹420",
-    "sellingPrice": "₹1,299",
-    "estimatedNetProfit": "₹440+/order",
-    "calcPreset": {
-      "sourcingCost": 390,
-      "sellingPrice": 1299,
-      "adCpa": 250,
-      "forwardShipping": 80,
-      "reverseShipping": 75,
-      "packagingCost": 15,
-      "rtoPercent": 28,
       "totalOrders": 100
     },
     "lockedNote": "Supplier & Meta Ad Proof — Telegram VIP Only"

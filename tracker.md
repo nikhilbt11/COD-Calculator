@@ -6,7 +6,7 @@
 - [x] **Part 2:** Sticky navbar, compact hero, interactive calculator, URL sync, share-link and WhatsApp-summary actions.
 - [x] **Part 3:** Product Vault, single-plan pricing, FAQ accordion, footer, static `/thank-you` route and SEO metadata.
 - [x] Domain purchased (owner-reported; DNS still pending).
-- [x] Portable Mini Air Blower PDF is present at `public/samples/air-blower-dossier.pdf` and included in the current `out/samples/` export.
+- [x] 3-in-1 Red Light Scalp Massager PDF is present at `public/samples/red-light-scalp-massager.pdf` and configured for the free sample download.
 - [x] Project documentation suite: `PRD.md`, `architecture.md`, `design.md`, `memory.md`, `rules.md`, `tracker.md`.
 - [x] `npm run build` passed after this documentation milestone; exported `/` and `/thank-you` as static routes.
 

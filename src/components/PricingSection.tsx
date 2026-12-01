@@ -11,11 +11,11 @@ const deliverables = [
 
 export function PricingSection() {
   return (
-    <section id="pricing" className="scroll-mt-20 border-t border-white/[0.07] bg-[#070D1D] px-4 py-14 sm:px-6 sm:py-16 lg:px-8">
+    <section id="pricing" tabIndex={-1} aria-labelledby="pricing-heading" className="scroll-mt-24 border-t border-white/[0.07] bg-[#070D1D] px-4 py-14 sm:px-6 sm:py-16 lg:px-8">
       <div className="mx-auto max-w-6xl">
         <div className="mx-auto max-w-2xl text-center">
           <p className="text-[10px] font-semibold uppercase tracking-[0.2em] text-emerald-400">One focused membership</p>
-          <h2 className="mt-3 text-2xl font-semibold tracking-tight text-white sm:text-3xl">Stop Burning Ad Spend on RTO Traps</h2>
+          <h2 id="pricing-heading" className="mt-3 text-2xl font-semibold tracking-tight text-white sm:text-3xl">Stop Burning Ad Spend on RTO Traps</h2>
           <p className="mt-3 text-sm leading-6 text-slate-400">Get practical, India-specific product research and the numbers to judge each opportunity before you spend on ads.</p>
         </div>
 

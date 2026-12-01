@@ -66,17 +66,16 @@ src/
 public/
 ├─ file.svg, globe.svg, next.svg, vercel.svg, window.svg   Starter assets; not used by current page composition
 └─ samples/
-   ├─ README.md                     Original reminder to add the sample PDF
-   └─ air-blower-dossier.pdf         Current public one-page sample
+   ├─ README.md                     Identifies the current sample PDF
+   ├─ air-blower-dossier.pdf         Archived sample PDF
+   └─ red-light-scalp-massager.pdf   Current public one-page sample
 ```
-
-`public/samples/README.md` still contains a reminder even though the PDF is now present.
 
 ## COD math module
 
 `src/lib/codMath.ts` exports `CodInputs`, `CodMetrics`, `DEFAULT_COD_INPUTS`, `CATEGORY_RTO_PRESETS`, `calculateCodMetrics`, `serializeInputsToQuery`, `parseInputsFromQuery` and `buildShareSummaryText`.
 
-Defaults: sourcing 460, selling 1499, CPA 250, forward shipping 80, reverse shipping 75, packaging 15, RTO 25%, total orders 100. Non-finite numeric inputs fall back to defaults; RTO is clamped to 0–80 and total orders have a minimum of 1.
+The 3-in-1 Red Light Scalp Massager defaults use ₹950 sourcing, ₹2,849 selling price, ₹250 CPA, ₹80 forward shipping, ₹75 reverse shipping, ₹20 packaging, 25% RTO and 100 orders. See `memory.md` for the expected results. Non-finite numeric inputs fall back to defaults; RTO is clamped to 0–80 and total orders have a minimum of 1.
 
 With `r = rtoPercent / 100`:
 

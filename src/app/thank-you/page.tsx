@@ -15,7 +15,8 @@ const steps = [
   },
   {
     title: "Message on Telegram",
-    body: "Send your payment screenshot to our Telegram account using the button below.",
+    body: <>Send your payment receipt screenshot to <strong className="font-semibold text-slate-200">{TELEGRAM_HANDLE}</strong> using the button below.</>,
+    note: "New to Telegram or don't have a @username? Download the free Telegram app, sign up with your mobile number in 30 seconds, and tap the button below—no @username required.",
   },
   {
     title: "Unlock the Private Channel",
@@ -49,6 +50,11 @@ export default function ThankYouPage() {
                 <div>
                   <p className="text-sm font-medium text-slate-200"><span className="mr-1.5 font-mono tabular-nums text-emerald-400">0{index + 1}</span>{step.title}</p>
                   <p className="mt-1 text-xs leading-5 text-slate-400">{step.body}</p>
+                  {step.note && (
+                    <p className="mt-2 rounded-lg border border-white/10 bg-white/[0.03] px-3 py-2 text-xs leading-5 text-slate-300">
+                      {step.note}
+                    </p>
+                  )}
                 </div>
               </li>
             ))}

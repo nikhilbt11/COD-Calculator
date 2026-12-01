@@ -292,9 +292,8 @@ export function CodCalculator() {
 
         <div className="mt-4 flex flex-wrap items-center justify-between gap-2 border-t border-white/[0.07] pt-3">
           <button type="button" onClick={resetDefaults} className="inline-flex items-center gap-1.5 rounded-md py-1 text-xs text-slate-400 transition hover:text-white">
-            <RotateCcw aria-hidden="true" className="h-3.5 w-3.5" /> Reset Defaults
+            <RotateCcw aria-hidden="true" className="h-3.5 w-3.5" /> Reset to Sample (Scalp Massager)
           </button>
-          <span className="text-[10px] text-slate-600">Sample: Portable Mini Air Blower</span>
         </div>
       </section>
 

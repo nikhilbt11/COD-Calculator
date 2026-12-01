@@ -2,7 +2,7 @@
 
 ## Product summary
 
-Margin Drops is a ₹499/month subscription to human-verified Indian COD product dossiers delivered through a private Telegram channel. A free, client-side COD and RTO calculator is the lead magnet. The static website previews one unlocked Portable Mini Air Blower sample and four redacted product teasers.
+Margin Drops is a ₹499/month subscription to human-verified Indian COD product dossiers delivered through a private Telegram channel. A free, client-side COD and RTO calculator is the lead magnet. The static website previews one unlocked 3-in-1 Red Light Scalp Massager sample and four redacted product teasers.
 
 ## Audience and problem
 
@@ -13,7 +13,7 @@ Indian COD dropshippers can lose ad spend, shipping and packaging costs on produ
 ```text
 Groups / Telegram / Reels / SEO
   → Free COD & RTO calculator
-  → Unlocked 1-page Air Blower sample + 4 redacted teasers
+  → Unlocked 1-page 3-in-1 Red Light Scalp Massager sample + 4 redacted teasers
   → Razorpay Payment Page (₹499/month; configure Telegram username capture)
   → Static /thank-you page
   → Manual Telegram follow-up and single-use private-channel invite
@@ -27,7 +27,7 @@ The web app does not verify payments or issue invites. The payment link is still
 - Category RTO presets: Gadgets 25%, Beauty & Health 28%, Home & Kitchen 33%, Fashion 40%.
 - Live SAFE / RISKY / TRAP verdict, profit and RTO metrics, break-even RTO/CPA, and revenue/cost totals.
 - Query-string input sync, copyable share link and WhatsApp-ready summary.
-- Product Vault with one unlocked Portable Mini Air Blower sample, four public-metric teasers, redacted supplier/ad proof and sample-to-calculator preset loading.
+- Product Vault with one unlocked 3-in-1 Red Light Scalp Massager sample, four public-metric teasers, redacted supplier/ad proof and sample-to-calculator preset loading.
 - One ₹499/month pricing plan, Telegram links, five-question accordion FAQ, footer and static `/thank-you` route.
 - Static Next.js export in `out/`; no account or login is required to use the calculator.
 

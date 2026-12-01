@@ -24,7 +24,7 @@ export default function Home() {
           </div>
         </section>
 
-        <section id="calculator" className="scroll-mt-20 px-4 pb-12 sm:px-6 lg:px-8">
+        <section id="calculator" className="scroll-mt-24 px-4 pb-12 sm:px-6 lg:px-8">
           <div className="mx-auto max-w-7xl">
             <CodCalculator />
           </div>

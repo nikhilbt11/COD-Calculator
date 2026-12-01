@@ -16,7 +16,7 @@
 
 ## Math, config and UI integrity
 
-- Do not change formulas in `src/lib/codMath.ts` without checking the Air Blower regression anchor in `memory.md` and zero-delivery, non-finite, clamp and empty-field behavior.
+- Do not change formulas in `src/lib/codMath.ts` without checking the 3-in-1 Red Light Scalp Massager regression anchor in `memory.md` and zero-delivery, non-finite, clamp and empty-field behavior.
 - Keep brand, price, Razorpay URL, Telegram handle/DM URL and sample PDF path in `src/lib/config.ts`; UI components should consume those exports rather than duplicate live external URLs.
 - Render financial amounts through `formatINR` where appropriate. Currency, percentages and order counts must use `font-mono tabular-nums`.
 - Preserve accessible labels, keyboard focus, `aria-expanded`/`aria-controls` on the FAQ and the calculator’s usable 375px layout.

@@ -30,12 +30,12 @@ export type CodMetrics = {
 };
 
 export const DEFAULT_COD_INPUTS: CodInputs = {
-  sourcingCost: 460,
-  sellingPrice: 1499,
+  sourcingCost: 950,
+  sellingPrice: 2849,
   adCpa: 250,
   forwardShipping: 80,
   reverseShipping: 75,
-  packagingCost: 15,
+  packagingCost: 20,
   rtoPercent: 25,
   totalOrders: 100,
 };

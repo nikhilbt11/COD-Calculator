@@ -16,6 +16,11 @@ export const metadata: Metadata = {
   title: "Indian COD & RTO Profit Calculator | Margin Drops",
   description:
     "Calculate Indian cash-on-delivery profit after ad spend, forward shipping, and RTO costs. Explore manually verified product dossiers from Margin Drops.",
+  icons: {
+    icon: [{ url: "/favicon.svg?v=3", type: "image/svg+xml" }],
+    shortcut: "/favicon.svg?v=3",
+    apple: "/favicon.svg?v=3",
+  },
   keywords: [
     "Indian COD profit calculator",
     "RTO calculator India",

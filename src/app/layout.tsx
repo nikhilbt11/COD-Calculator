@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+import type { Metadata, Viewport } from "next";
 import { JetBrains_Mono, Plus_Jakarta_Sans } from "next/font/google";
 import "./globals.css";
 
@@ -39,9 +39,20 @@ export const metadata: Metadata = {
   },
 };
 
+export const viewport: Viewport = { themeColor: "#F8FAFC" };
+
+const initializeTheme = `try {
+  if (localStorage.getItem("margindrops-theme") === "dark") {
+    document.documentElement.classList.add("dark");
+  }
+} catch {}`;
+
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
-    <html lang="en" className={`${plusJakartaSans.variable} ${jetBrainsMono.variable} h-full antialiased`}>
+    <html lang="en" suppressHydrationWarning className={`${plusJakartaSans.variable} ${jetBrainsMono.variable} h-full antialiased`}>
+      <head>
+        <script id="margindrops-theme" dangerouslySetInnerHTML={{ __html: initializeTheme }} />
+      </head>
       <body className="min-h-full">{children}</body>
     </html>
   );
